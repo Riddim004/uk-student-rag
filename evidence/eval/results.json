@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T17:45:37+00:00",
+  "generated_at": "2026-12-23T23:36:46+00:00",
   "splits": {
     "dev": {
       "dataset": {
@@ -49,8 +49,9 @@
           "min_rerank_score": -3.0,
           "min_sparse_score": 0.0
         },
-        "generated_at": "2026-11-01T17:45:37+00:00",
-        "git_commit": "7b88dec",
+        "generated_at": "2026-12-23T23:36:46+00:00",
+        "git_commit": "bae80cf",
+        "git_dirty": false,
         "k": 10,
         "platform": "Windows-11-10.0.26200-SP0",
         "python": "3.12.10",
@@ -5368,8 +5369,9 @@
           "min_rerank_score": -3.0,
           "min_sparse_score": 0.0
         },
-        "generated_at": "2026-11-01T17:45:37+00:00",
-        "git_commit": "7b88dec",
+        "generated_at": "2026-12-23T23:36:46+00:00",
+        "git_commit": "bae80cf",
+        "git_dirty": false,
         "k": 10,
         "platform": "Windows-11-10.0.26200-SP0",
         "python": "3.12.10",

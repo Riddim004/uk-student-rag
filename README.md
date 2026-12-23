@@ -68,12 +68,12 @@ answer/refuse decision. Scalar dense/BM25 thresholds were calibrated and failed
 
 | Item | Measurement |
 |---|---|
-| BM25 query | 0.37 ms p50 |
-| Dense query | 15.64 ms p50 |
-| Hybrid query | 16.39 ms p50 |
-| Reranker gate (top 15) | ~0.9 s p50 |
-| Full extractive pipeline | ~1.0 s p50 (1.14 s p95) |
-| Cold start (load E5 + embed corpus + load reranker) | ~23 s |
+| BM25 query | 0.46 ms p50 |
+| Dense query | 17.73 ms p50 |
+| Hybrid query | 18.49 ms p50 |
+| Reranker gate (top 15) | ~0.93 s p50 |
+| Full extractive pipeline | ~0.93 s p50 (1.03 s p95) |
+| Cold start (load E5 + embed corpus + load reranker) | ~20 s |
 | Peak RSS | ~2.2 GB |
 | Local demo | **$0** API cost per query |
 | Local retrieval + `gpt-4o-mini` | **$0.28 per 1,000 queries** |
@@ -167,7 +167,7 @@ python -m pytest -q                      # 78 deterministic tests
 
 Every report records the corpus hash, chunk hash, eval hash, git commit and
 dirty flag, Python/platform, model names and all retrieval settings. The
-committed evidence was produced on top of `7b88dec` with a dirty tree; after
+committed evidence was produced on a clean tree at commit `bae80cf`; after
 committing your own changes, re-run the commands so the hash identifies the
 exact code.
 

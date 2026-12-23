@@ -2,7 +2,7 @@
 
 What can go wrong, how it is detected, what the system does, and what the user
 sees. Figures are from the test split of the 50-query eval set
-(`evidence/eval/report.md`, commit `7b88dec`, corpus
+(`evidence/eval/report.md`, commit `bae80cf`, corpus
 `e12e0d7011f1d5c1`, reranker gate at `-3.0`).
 
 ## Failure taxonomy

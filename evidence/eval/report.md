@@ -9,9 +9,10 @@
 
 | Field | Value |
 |---|---|
-| generated_at | `2026-11-01T17:45:37+00:00` |
+| generated_at | `2026-12-23T23:36:46+00:00` |
 | split | `dev` |
-| git_commit | `7b88dec` |
+| git_commit | `bae80cf` |
+| git_dirty | `False` |
 | corpus_hash | `e12e0d7011f1d5c1d1df0ea3d975281729478dba4cc2619bc340ce98ecd41083` |
 | chunk_hash | `40c5b768d5e6d2c49a15d6ef904f62aa4ff240705d82483911cc7d3c4700cb20` |
 | eval_hash | `7a45aea123b56ee9fbf75d7b56b01233a439aff93eb10fcc41c6ace8f7c2d204` |
@@ -208,9 +209,10 @@ Retrieval metrics are computed over answerable queries only. Unanswerable querie
 
 | Field | Value |
 |---|---|
-| generated_at | `2026-11-01T17:45:37+00:00` |
+| generated_at | `2026-12-23T23:36:46+00:00` |
 | split | `test` |
-| git_commit | `7b88dec` |
+| git_commit | `bae80cf` |
+| git_dirty | `False` |
 | corpus_hash | `e12e0d7011f1d5c1d1df0ea3d975281729478dba4cc2619bc340ce98ecd41083` |
 | chunk_hash | `40c5b768d5e6d2c49a15d6ef904f62aa4ff240705d82483911cc7d3c4700cb20` |
 | eval_hash | `7a45aea123b56ee9fbf75d7b56b01233a439aff93eb10fcc41c6ace8f7c2d204` |

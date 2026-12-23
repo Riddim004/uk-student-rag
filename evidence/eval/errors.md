@@ -1,6 +1,6 @@
 # Error analysis — test split
 
-Commit: `7b88dec` | corpus: `e12e0d7011f1d5c1` | eval: `7a45aea123b56ee9`
+Commit: `bae80cf` | corpus: `e12e0d7011f1d5c1` | eval: `7a45aea123b56ee9`
 
 Each row is a query whose retrieval or gate outcome was not a clean hit.
 `relevant` is the labelled set; `retrieved` is the top-3 ranked chunk ids.

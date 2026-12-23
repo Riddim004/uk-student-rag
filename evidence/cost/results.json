@@ -52,11 +52,11 @@
   "environment": {
     "cpu_count_logical": 32,
     "cpu_count_physical": 16,
-    "generated_at": "2026-11-01T18:25:48+00:00",
-    "git_commit": "7b88dec",
-    "git_dirty": true,
+    "generated_at": "2026-12-23T23:38:01+00:00",
+    "git_commit": "bae80cf",
+    "git_dirty": false,
     "platform": "Windows-11-10.0.26200-SP0",
-    "process_rss_baseline_mb": 202.3,
+    "process_rss_baseline_mb": 202.0,
     "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
     "psutil": "7.2.2",
     "python": "3.12.10",
@@ -67,9 +67,9 @@
     "torch_threads": 16
   },
   "method": {
-    "passes": 3,
+    "passes": 5,
     "percentile": "nearest-rank",
-    "samples_per_system": 150,
+    "samples_per_system": 250,
     "timing": "perf_counter_ns around one call, single process, single client",
     "warmup_queries": 3
   },

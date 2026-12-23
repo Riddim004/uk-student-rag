@@ -1,6 +1,10 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4007.48it/s]
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3144.41it/s]
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3188.56it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2880.02it/s]
 [gate] 01/50 q01 answerable dense=0.886 sparse=21.41 rerank=2.982
 [gate] 02/50 q02 answerable dense=0.885 sparse=15.15 rerank=6.891
 [gate] 03/50 q03 answerable dense=0.917 sparse=17.76 rerank=9.576
@@ -53,7 +57,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [gate] 50/50 q50 answerable dense=0.850 sparse=3.73 rerank=5.837
 # Relevance gate calibration
 
-Commit: `7b88dec` | rerank: `True` | candidate_k: 50 | rerank_k: 15
+Commit: `bae80cf` | rerank: `True` | candidate_k: 50 | rerank_k: 15
 
 The gate answers only when the strongest underlying score clears a
 threshold. Thresholds are selected on the **dev** split; the **test**

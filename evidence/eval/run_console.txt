@@ -1,20 +1,10 @@
 [eval] building corpus from 74 sections ...
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3558.75it/s]
-[eval] corpus ready in 20.1s (167 chunks), systems=['bm25', 'dense', 'hybrid', 'hybrid+rerank', 'hybrid+rerank-gate']
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3684.62it/s]
+[eval] corpus ready in 19.7s (167 chunks), systems=['bm25', 'dense', 'hybrid', 'hybrid+rerank', 'hybrid+rerank-gate']
 [eval] split=dev (25 queries)
-[eval]   bm25 ...
-[eval]   bm25 done in 0.1s
-[eval]   dense ...
-[eval]   dense done in 0.6s
-[eval]   hybrid ...
-[eval]   hybrid done in 0.6s
-[eval]   hybrid+rerank ...
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2426.28it/s]
-[eval]   hybrid+rerank done in 27.4s
-[eval]   hybrid+rerank-gate ...
-[eval]   hybrid+rerank-gate done in 13.9s
-[eval] split=test (25 queries)
 [eval]   bm25 ...
 [eval]   bm25 done in 0.1s
 [eval]   dense ...
@@ -22,9 +12,23 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [eval]   hybrid ...
 [eval]   hybrid done in 0.5s
 [eval]   hybrid+rerank ...
-[eval]   hybrid+rerank done in 22.1s
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2960.85it/s]
+[eval]   hybrid+rerank done in 28.2s
 [eval]   hybrid+rerank-gate ...
-[eval]   hybrid+rerank-gate done in 13.2s
+[eval]   hybrid+rerank-gate done in 14.4s
+[eval] split=test (25 queries)
+[eval]   bm25 ...
+[eval]   bm25 done in 0.1s
+[eval]   dense ...
+[eval]   dense done in 0.5s
+[eval]   hybrid ...
+[eval]   hybrid done in 0.6s
+[eval]   hybrid+rerank ...
+[eval]   hybrid+rerank done in 24.5s
+[eval]   hybrid+rerank-gate ...
+[eval]   hybrid+rerank-gate done in 14.5s
 # Retrieval evaluation
 
 # Retrieval evaluation report — dev split
@@ -36,9 +40,10 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 
 | Field | Value |
 |---|---|
-| generated_at | `2026-11-01T17:45:37+00:00` |
+| generated_at | `2026-12-23T23:36:46+00:00` |
 | split | `dev` |
-| git_commit | `7b88dec` |
+| git_commit | `bae80cf` |
+| git_dirty | `False` |
 | corpus_hash | `e12e0d7011f1d5c1d1df0ea3d975281729478dba4cc2619bc340ce98ecd41083` |
 | chunk_hash | `40c5b768d5e6d2c49a15d6ef904f62aa4ff240705d82483911cc7d3c4700cb20` |
 | eval_hash | `7a45aea123b56ee9fbf75d7b56b01233a439aff93eb10fcc41c6ace8f7c2d204` |
@@ -235,9 +240,10 @@ Retrieval metrics are computed over answerable queries only. Unanswerable querie
 
 | Field | Value |
 |---|---|
-| generated_at | `2026-11-01T17:45:37+00:00` |
+| generated_at | `2026-12-23T23:36:46+00:00` |
 | split | `test` |
-| git_commit | `7b88dec` |
+| git_commit | `bae80cf` |
+| git_dirty | `False` |
 | corpus_hash | `e12e0d7011f1d5c1d1df0ea3d975281729478dba4cc2619bc340ce98ecd41083` |
 | chunk_hash | `40c5b768d5e6d2c49a15d6ef904f62aa4ff240705d82483911cc7d3c4700cb20` |
 | eval_hash | `7a45aea123b56ee9fbf75d7b56b01233a439aff93eb10fcc41c6ace8f7c2d204` |

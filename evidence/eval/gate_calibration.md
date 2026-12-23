@@ -1,6 +1,6 @@
 # Relevance gate calibration
 
-Commit: `7b88dec` | rerank: `True` | candidate_k: 50 | rerank_k: 15
+Commit: `bae80cf` | rerank: `True` | candidate_k: 50 | rerank_k: 15
 
 The gate answers only when the strongest underlying score clears a
 threshold. Thresholds are selected on the **dev** split; the **test**
